@@ -1,0 +1,11 @@
+{
+    "name": "张三",
+    "age": 25,
+    "isStudent": false,
+    "hobbies": ["篮球", "编程"],
+    "address": {
+      "city": "北京",
+      "street": "中关村大街"
+    },
+    "scores": [90.5, 88, 95]
+}
